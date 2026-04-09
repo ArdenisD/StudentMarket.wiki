@@ -18,6 +18,7 @@
 
 
 ## Retention
+- Calculated by Daily Active Users
 
 
 ## Task Success
