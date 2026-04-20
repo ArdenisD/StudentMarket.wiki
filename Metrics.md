@@ -2,6 +2,7 @@
 <img width="877" height="681" alt="Heart Framework for csc305" src="https://github.com/user-attachments/assets/4e260051-bdc5-4c4a-a86d-dec845cc2bf5" />
 
 
+
 • **Net Promoter Score (NPS)**  
 Collected by adding a survey question after every 5th login by a user:  
 "How likely are you to recommend StudentMarket to a friend (0-10)?"  
