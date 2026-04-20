@@ -1,16 +1,16 @@
 # DESCRIPTION OF METRICS - [HEART FRAMEWORK](https://docs.google.com/presentation/d/14-b1dHeZts_G9-zYIeCYkWgLUiL_oDnGGIDNVXfwyNQ/edit?usp=sharing)
 <img width="877" height="681" alt="Heart Framework for csc305" src="https://github.com/user-attachments/assets/4e260051-bdc5-4c4a-a86d-dec845cc2bf5" />
 
-## **Net Promoter Score (NPS)**  
+## **Net Promoter Score**  
 - Collected by adding a survey question after every 5th login by a user
 - The response is stored in a Firebase Firestore collection
 
-## **Adoption (New User Signups)**  
+## **Adoption**  
 - Collected automatically through Firebase Authentication
 - Tracks when a new user signs up using their .edu email address
 - The number of new users per day can be tracked through Firebase Analytics.
 
-## **Daily Active Users (DAU)**  
+## **Daily Active Users**  
 - Collected automatically through Firebase Analytics
 - Tracks the number of unique users opening the app each day
 
