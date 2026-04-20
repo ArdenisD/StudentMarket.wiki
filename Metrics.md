@@ -18,10 +18,12 @@
 - Measured through Firebase Analytics returning user metrics
 - Tracks how many users return to the app after their first session
 
-## **Click Through Rate for Listing Discovery**
+#Task Success
+
+### **Click Through Rate for Listing Discovery**
 - Tracked using Firebase Analytics custom events
 - CTR is the number of listing_click events divided by number of listing_impression events
 
-## **Message Initiation Rate**
+### **Message Initiation Rate**
 - Tracked using Firebase Analytics custom events
 - Message Initiation Rate = number of message_seller_click events divided by number of listing_view events
