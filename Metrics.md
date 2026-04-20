@@ -18,7 +18,7 @@
 - Measured through Firebase Analytics returning user metrics
 - Tracks how many users return to the app after their first session
 
-#Task Success
+# Task Success
 
 ### **Click Through Rate for Listing Discovery**
 - Tracked using Firebase Analytics custom events
