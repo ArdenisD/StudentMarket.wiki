@@ -14,8 +14,8 @@ Brief Description: StudentMarket is a digital marketplace where college students
 
 # Main features:
 - Buy and sell servics and/or items from listing of your selected college
-- In app messaging
-- Listing filter
+- In app messaging between buyer's and seller's
+- Listing filter by category
 - User profiles and ratings
 
 # Technologies used: 
