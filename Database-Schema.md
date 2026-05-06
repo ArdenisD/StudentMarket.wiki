@@ -5,35 +5,44 @@ Detail the structure of the Firestore database used in the app.
 # Database Diagram
 
 
-# Collections and Documents
+# Collections, Documents, Fields, and Data Types
 
 ### chats
 
-### listings
+Description: 
+Document structure:
 
-### nps_responses
-
-### userData
-
-### userRatings
-
-# Fields and Data Types
-
-### chats
-- Fields
+- Document field details
+   - buyer_uid (string): The user ID of the buyer in the conversation.
 
 
 ### listings
-- Fields
+
+Description: 
+Document structure:
+
+- Document field details
 
 ### nps_responses
-- Fields
+
+Description: 
+Document structure:
+
+- Document field details
 
 ### userData
-- Fields
+
+Description: 
+Document structure:
+
+- Document field details
 
 ### userRatings
-- Fields
+
+Description: 
+Document structure:
+
+- Document field details
 
 
 
