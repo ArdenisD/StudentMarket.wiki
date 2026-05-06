@@ -36,6 +36,9 @@ The purpose of this section is to provide a visual outline of how users will int
 ### AI help screen
 <img width="312" height="398" alt="Ai to help set price" src="https://github.com/user-attachments/assets/b1631b5f-024c-4f94-bfda-6f28c08badc7" />
 
+### Create listing screen
+<img width="327" height="442" alt="Create listing" src="https://github.com/user-attachments/assets/6f4cfb90-5979-4784-a7b9-1a7589438f2a" />
+
 
 # App Screen Flow 
 
