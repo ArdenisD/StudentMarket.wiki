@@ -9,7 +9,7 @@ Detail the structure of the Firestore database used in the app.
 
 ### chats
 
-`
+```
 buyer_name: ""
 buyer_uid: "4BFt9gHzT7TjqOgE9YJHCKxd81t1"
 chat_Id: "4BFt9gHzT7TjqOgE9YJHCKxd81t1_4BFt9gHzT7TjqOgE9YJHCKxd81t1"
@@ -120,4 +120,4 @@ seller_uid: "4BFt9gHzT7TjqOgE9YJHCKxd81t1"
     "created_time": "DateTime",
     "phone_number": "String"
   }
-}`
+}```
