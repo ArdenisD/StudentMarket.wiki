@@ -29,14 +29,23 @@ There is no custom rules or integrations for authentication other than the stand
 
 
 
-# Deployment
+### Deployment
 
 
 
 # Database Security
 
-# Metrices/Analytics
+The database security rules are set by Firebase and Flutterflow. The rules are read/write and delete/create access.
 
-# A/B Testing
+# Metrics/Analytics
 
-# Remote Configuration
+Metric 1 -   - 
+Metric 2 -   - 
+Metric 3 -   - 
+Metric 4 -   - 
+
+# A/B Testing and Remote Configuration
+
+### Signup Button Text Test
+
+The signup button on the login page is an A/B test StudentMarket has, it is also a Remote Configuration. The configurations take place on the text of the button, the baseline description which is given to 50% of users and variant A which is given the other 50%. The purpose of this is to see if there is any increase in the amount of conversions between the two variations.
