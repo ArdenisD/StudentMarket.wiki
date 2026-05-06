@@ -10,6 +10,7 @@ Detail the structure of the Firestore database used in the app.
 ### chats
 
 Description: 
+
 Document structure:
 
 - Document field details
@@ -18,7 +19,8 @@ Document structure:
 
 ### listings
 
-Description: 
+Description:
+ 
 Document structure:
 
 - Document field details
@@ -26,6 +28,7 @@ Document structure:
 ### nps_responses
 
 Description: 
+
 Document structure:
 
 - Document field details
@@ -33,6 +36,7 @@ Document structure:
 ### userData
 
 Description: 
+
 Document structure:
 
 - Document field details
@@ -40,6 +44,7 @@ Document structure:
 ### userRatings
 
 Description: 
+
 Document structure:
 
 - Document field details
