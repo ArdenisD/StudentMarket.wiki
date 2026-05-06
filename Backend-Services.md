@@ -18,6 +18,21 @@ There is no custom rules or integrations for authentication other than the stand
 
 # Cloud Functions
 
+### Cloud Function: 
+
+
+### Function Trigger
+
+- 
+
+### Cloud Function Code:
+
+
+
+# Deployment
+
+
+
 # Database Security
 
 # Metrices/Analytics
