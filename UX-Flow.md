@@ -39,3 +39,4 @@ The purpose of this section is to provide a visual outline of how users will int
 
 
 # Wireframe
+<img width="1197" height="337" alt="Wireframe" src="https://github.com/user-attachments/assets/bad89171-cde4-4ae0-a4b8-680ebdf451a3" />
