@@ -17,8 +17,11 @@ StudentMarket's frontend is built using FlutterFlow, a visual development platfo
 - Widgets - Flutterflow provides many useful widgets to build the interface with, the most important being:
 
    Textfield - Allows users to input any text they want, like for a description, to chat between a seller/buyer, login information, etc
+
    Buttons - Allows for users to delete or publish listings and navigate between pages
+
    DropDown - Allows users to sort by specified category of a listing
+
    ListingPreview - Allows users to see listings available and to see what listings they have published
 
 # Backend Architecture
