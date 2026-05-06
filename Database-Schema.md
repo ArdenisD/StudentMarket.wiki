@@ -38,9 +38,17 @@ Detail the structure of the Firestore database used in the app.
 
 
 
-## Relationships
+## Relationships between collections
 - The `uid` field in `listings`, `buyer_uid`, `seller_uid`, `sender_uid`, `fromUserId`, `toUserId`, and `nps_responses` are all references to the `uid` field in the `users` and `userData` collections.
-- 
+- The `uid` field in the `listings` collection is a reference to the `uid` field in the `users`/`userData` collections, identifying who created the listing.
+- The `college` field in `listings` corresponds to the `univsersity` field in `userData`, linking listings to a specific college community.
+- The `messages` collection is a subcollection of the `chats` collection, where each message document belongs to a specific chat via the `chat_id` field.
+- The `buyer_uid` and `seller_uid` fields in the `chats` collection are references to the `uid` field in the `users`/`userData` collections.
+- The `chat_id` field in `messages` is a reference to the parent document in the `chats` collection.
+- The `fromUserId` and `toUserId` fields in `userRatings` are references to the `uid` field in the `users`/`userData` collections.
+- The `chatId` field in `userRatings` is a reference to the `chat_id` field in the `chats` collection, linking each rating to the transaction conversation it came from.
+- The `avgRating` and `numRatings` fields in `userData` and `listings` are derived from the scores stored in the `userRatings` collection.
+- The `uid` field in `nps_responses` is a reference to the `uid` field in the `users`/`userData` collections, identifying which user submitted the response.
 
 # JSON Schema
 
