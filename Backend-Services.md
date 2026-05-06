@@ -19,11 +19,11 @@ There is no custom rules or integrations for authentication other than the stand
 # Cloud Functions
 
 ### Cloud Function: myAI
-The `myAI`
+The `myAI` Cloud Function is used to help a seller set a price for their services and/or item with the help of GEMINI.
 
 ### Function Trigger
 
-- 
+- This function is triggered when a user navigates to the AI help screen, enters a prompt and then hits enter. Users can get to there from the Create listing screen by clicking on the "Use AI for Pricing" button.
 
 ### Cloud Function Code:
 ```
@@ -71,10 +71,9 @@ exports.myAI = onRequest(
     });
 ```
 
-
 ### Deployment
 
-
+The Cloud function is deployed using Flutterflow, as it has intergration with Firebase functions which allows it to function.
 
 # Database Security
 
