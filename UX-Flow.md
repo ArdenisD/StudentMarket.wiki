@@ -33,8 +33,11 @@ The purpose of this section is to provide a visual outline of how users will int
 ### Rating screen:
 <img width="323" height="276" alt="rating screen" src="https://github.com/user-attachments/assets/c9c8b58e-8d28-44bb-a855-84e72b6132e8" />
 
+### AI help screen
+<img width="312" height="398" alt="Ai to help set price" src="https://github.com/user-attachments/assets/b1631b5f-024c-4f94-bfda-6f28c08badc7" />
 
-# Screen Flow 
+
+# App Screen Flow 
 
 
 
