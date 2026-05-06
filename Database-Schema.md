@@ -134,4 +134,4 @@ Detail the structure of the Firestore database used in the app.
     "created_time": "DateTime",
     "phone_number": "String"
   }
-}```
+}
