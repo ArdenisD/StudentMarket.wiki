@@ -18,8 +18,8 @@ There is no custom rules or integrations for authentication other than the stand
 
 # Cloud Functions
 
-### Cloud Function: 
-
+### Cloud Function: myAI
+The `myAI`
 
 ### Function Trigger
 
