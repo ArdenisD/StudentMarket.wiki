@@ -26,7 +26,50 @@ There is no custom rules or integrations for authentication other than the stand
 - 
 
 ### Cloud Function Code:
+```
+const {onRequest} = require("firebase-functions/v2/https");
+const axios = require("axios");
 
+
+exports.myAI = onRequest(
+    {cors: [/flutterflow\.app$/, /flutterflow\.io$/]},
+    async (request, response) => {
+      const GEMINI_API_KEY = "AIzaSyCB_Ytqid6_B_KYgGdTAvCVAilDv16ENao";
+
+
+      const requestJson = request.body;
+      let promptResponse = "No prompt provided.";
+
+
+      if (requestJson && "prompt" in requestJson) {
+        const prompt = requestJson.prompt;
+        console.log(`Received request for prompt: ${prompt}`);
+
+
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
+        const requestData = {
+          contents: [{
+            parts: [{text: prompt}],
+          }],
+        };
+
+
+        try {
+          const response = await axios.post(apiUrl, requestData, {
+            headers: {
+              "Content-Type": "application/json",
+            },
+          });
+          promptResponse = response.data.candidates[0].content.parts[0].text;
+        } catch (error) {
+          console.error("Error generating content:", error);
+          promptResponse = "Error generating content";
+        }
+      }
+      console.log(promptResponse);
+      response.send({response_text: promptResponse});
+    });
+```
 
 
 ### Deployment
