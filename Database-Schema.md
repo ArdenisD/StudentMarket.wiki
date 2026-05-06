@@ -9,9 +9,9 @@ Detail the structure of the Firestore database used in the app.
 
 ### chats
 
-Description: 
+Description: This collection contains documents that represent individual chat conversations between buyers and sellers.
 
-Document structure:
+Document structure: Each document in this collection represents a single chat conversation between a buyer and a seller. Each chat document also contains a subcollection called messages that holds the individual messages exchanged in that conversation.
 
 - Document field details
    - buyer_uid (String): The user ID of the buyer in the conversation.
@@ -34,9 +34,9 @@ Document structure:
 
 ### listings
 
-Description:
+Description: This collection contains documents that represent individual marketplace listings created by sellers.
  
-Document structure:
+Document structure: Each document in this collection represents a single listing posted by a seller and the associated information with them.
 
 - Document field details
    - title (String): The title of the listing.
@@ -60,9 +60,9 @@ Document structure:
 
 ### nps_responses
 
-Description: 
+Description: This collection contains documents that represent individual Net Promoter Score survey responses submitted by users.
 
-Document structure:
+Document structure: Each document in this collection represents a single Net Promoter Score response from a user.
 
 - Document field details
    - score (Integer): The Net Promoter Score submitted by the user.
@@ -76,9 +76,9 @@ Document structure:
 
 ### userData
 
-Description: 
+Description: This collection contains documents that represent individual user accounts registered.
 
-Document structure:
+Document structure: Each document in this collection represents a single user's profile, storing their personal details.
 
 - Document field details
    - email (String): The email address of the user.
@@ -97,9 +97,9 @@ Document structure:
 
 ### userRatings
 
-Description: 
+Description: This collection contains documents that represent individual ratings submitted by users.
 
-Document structure:
+Document structure: Each document in this collection represents a single user-to-user rating.
 
 - Document field details
    - ratingId (String): The unique identifier for the rating.
@@ -111,9 +111,9 @@ Document structure:
 
 ### users
 
-Description: 
+Description: This collection contains documents that represent individual user accounts and public profile information.
 
-Document structure:
+Document structure: Each document in this collection represents a single user, storing their core authentication details and public profile information.
 
 - Document field details
    - email (String): The email address of the user.
