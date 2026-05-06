@@ -19,6 +19,24 @@ Detail the structure of the Firestore database used in the app.
 
 # Fields and Data Types
 
+### chats
+- Fields
+
+
+### listings
+- Fields
+
+### nps_responses
+- Fields
+
+### userData
+- Fields
+
+### userRatings
+- Fields
+
+
+
 
 ## Relationships
 
