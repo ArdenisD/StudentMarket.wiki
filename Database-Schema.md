@@ -39,7 +39,7 @@ Detail the structure of the Firestore database used in the app.
 
 
 ## Relationships
-
+- The 'uid' field in 'listings', 'buyer_uid', 'seller_uid', 'sender_uid', 'fromUserId', 'toUserId', and 'nps_responses' are all references to the 'uid' field in the 'users' and 'userData' collections.
 
 # JSON Schema
 
