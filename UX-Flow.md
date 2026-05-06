@@ -39,6 +39,9 @@ The purpose of this section is to provide a visual outline of how users will int
 ### Create listing screen
 <img width="327" height="442" alt="Create listing" src="https://github.com/user-attachments/assets/6f4cfb90-5979-4784-a7b9-1a7589438f2a" />
 
+### Edit profile information screen
+<img width="320" height="573" alt="Edit profile information" src="https://github.com/user-attachments/assets/f5661fab-4cd2-47d2-adcc-a80a2b60c98f" />
+
 
 # App Screen Flow 
 
