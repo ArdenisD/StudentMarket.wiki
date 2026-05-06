@@ -40,8 +40,11 @@ The database security rules are set by Firebase and Flutterflow. The rules are r
 # Metrics/Analytics
 
 Metric 1 -   - 
+
 Metric 2 -   - 
+
 Metric 3 -   - 
+
 Metric 4 -   - 
 
 # A/B Testing and Remote Configuration
