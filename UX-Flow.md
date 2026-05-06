@@ -40,7 +40,7 @@ The purpose of this section is to provide a visual outline of how users will int
 <img width="320" height="573" alt="Edit profile information" src="https://github.com/user-attachments/assets/f5661fab-4cd2-47d2-adcc-a80a2b60c98f" />
 
 # App Screen Flow 
-<img width="7359" height="4125" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/19569894-3573-42d5-b5cb-363c4b0db304" />
+<img width="1147" height="625" alt="app screen layout " src="https://github.com/user-attachments/assets/4e564b86-a16b-451b-aafb-d67b0b9cd770" />
 
 # Wireframe
 <img width="1197" height="337" alt="Wireframe" src="https://github.com/user-attachments/assets/bad89171-cde4-4ae0-a4b8-680ebdf451a3" />
