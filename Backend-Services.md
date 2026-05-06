@@ -81,13 +81,7 @@ The database security rules are set by Firebase and Flutterflow. The rules are r
 
 # Metrics/Analytics
 
-Metric 1 -   - 
-
-Metric 2 -   - 
-
-Metric 3 -   - 
-
-Metric 4 -   - 
+StudentMarket uses Firebase Analytics to track user behavior and app interactions. Captured events include screen views and widget interactions such as button taps and navigation actions. Custom events have been implemented to track other activities, including listing views, listing detail page loads, and chat screen queries. User registration is tracked from whenever a user signs up. Additionally, a Net Promoter Score survey is embedded in the app, with responses recorded via a dedicated custom analytics event.
 
 # A/B Testing and Remote Configuration
 
