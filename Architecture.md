@@ -3,8 +3,7 @@
 This document outlines the frontend and backend architecture of the StudentMarket, covering its major components, libraries, and tools, as well as how they interact.
 
 # Architecture Diagram
-
-
+<img width="867" height="597" alt="Screenshot 2026-05-06 221633" src="https://github.com/user-attachments/assets/7ed9dec8-821e-47b3-9f4e-3a07f3ed2a51" />
 
 # Frontend Architecture
 
