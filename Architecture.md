@@ -39,5 +39,4 @@ The backend of StudentMarket uses Firebase for authentication, data storage, app
 
 ### Third-party service
 - GEMINI API - Third-party AI service used to generate responses to user prompts within the app.
-
-
+- Hipolabs API - Third-party service that's used to generate names of universities.
