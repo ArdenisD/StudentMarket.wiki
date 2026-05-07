@@ -3,7 +3,7 @@
 Detail the structure of the Firestore database used in the app.
 
 # Database Diagram
-
+<img width="821" height="646" alt="database diagram" src="https://github.com/user-attachments/assets/360ba65f-7b50-453b-a34e-c54d12c93679" />
 
 # Collections, Documents, Fields, and Data Types
 
