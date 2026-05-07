@@ -23,11 +23,21 @@ DropDown - Allows users to sort by specified category of a listing
 
 ListingPreview - Allows users to see listings available and to see what listings they have published
 
+### Libraries and Tools:
+- Figma was used to approve of the initial designs and UI 
+- Flutterflow was the main application used to construct the frontend of the app
+
 # Backend Architecture
 
 The backend of StudentMarket uses Firebase for authentication, data storage, app analytics, and A/B testing.
 
 ### Firebase Tools
+- Firebase - The center of the backend, it provides the other features listed below.
+- Firebase Authentication - Deals with signing in and account creation
+- Firebase Databases & Storage - Stores all application data including user profiles, listings, chats, messages, ratings, and listing images.
+- Firebase Analytics - Tracks user behavior and app interactions, including screen viewing, clicks, listing views, and user sign-ups.
 
+### Third-party service
+- GEMINI API - Third-party AI service used to generate responses to user prompts within the app.
 
 
