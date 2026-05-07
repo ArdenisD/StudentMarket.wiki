@@ -17,18 +17,18 @@ Request Method: `POST`
 Purpose: The cloud function helps the user set the price for the service and/or item they are selling.
 
 Request Format:
-`
+```
 {
   "prompt": "<message>"
 }
-`
+```
 
 Response Format:
-`
+```
 {
   "prompt": "hello there"
 }
-`
+```
 
 # Request and Response Formats
 
